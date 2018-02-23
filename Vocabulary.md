@@ -1,1 +1,1 @@
-Welcome to the General-Resources wiki!
+https://quizlet.com/8775815/software-engineering-vocabulary-flash-cards/
