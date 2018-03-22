@@ -1,1 +1,0 @@
-tell us what's good and what's bad
