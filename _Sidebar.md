@@ -4,6 +4,6 @@
   * ddd
 <details>
   <summary>Click to expand</summary>
-  * [whatever](https://www.badgerbadgerbadger.com)
-  * [wateva](http://weeblsstuff.wikia.com/wiki/Mr_Stabby)
+  <a href="https://www.badgerbadgerbadger.com">tur</a>
+  <a href="http://weeblsstuff.wikia.com/wiki/Mr_Stabby">dle</a>
 </details>
