@@ -1,1 +1,15 @@
-new
+Anything to do with Vanilla JavaScript.
+
+* [JavaScript.info](http://javascript.info/)
+* [A Practical Introduction](https://shawnr.gitbooks.io/practical-introduction-to-javascript/content/)
+* [Awesome JavaScript Learning](https://github.com/micromata/awesome-javascript-learning)
+* [Tricky Things](https://github.com/elewa-academy/General-Resources/blob/master/javascript/tricky-things.md)
+* [Objects](https://github.com/elewa-academy/General-Resources/blob/master/javascript/js/01-objects-1.md)
+  * [Progressive Examples](https://github.com/elewa-academy/General-Resources/tree/master/javascript/using-js/objects)
+  * [Prototypes](https://github.com/elewa-academy/General-Resources/blob/master/javascript/using-js/prototypes.md)
+  * [Factories](https://github.com/elewa-academy/General-Resources/blob/master/javascript/using-js/factories.md)
+  * [Classes](https://github.com/elewa-academy/General-Resources/blob/master/javascript/using-js/classes.md)
+* [Scope & Context 1](https://github.com/elewa-academy/General-Resources/blob/master/javascript/js/01-scope-context-1.md)
+* [Scope & Context 2 - Closures](https://github.com/elewa-academy/General-Resources/blob/master/javascript/closures.md)
+* [Functions](https://github.com/elewa-academy/General-Resources/blob/master/javascript/js/01-functions.md)
+* [Primitives & Coersion](https://github.com/elewa-academy/General-Resources/blob/master/javascript/js/03-primitives.md)
