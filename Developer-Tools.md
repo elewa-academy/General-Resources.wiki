@@ -1,1 +1,10 @@
-new
+Things that make our lives easier.
+
+* [Node's 3 Superpowers](https://github.com/elewa-academy/General-Resources/blob/master/developer-tools/node-js.md)
+* [NPM](https://github.com/elewa-academy/General-Resources/blob/master/developer-tools/node-npm-yarn.md)
+* [Git & GitHub](https://github.com/elewa-academy/General-Resources/blob/master/developer-tools/git-github/README.md)
+* [Shell Scripts](https://github.com/elewa-academy/General-Resources/blob/master/developer-tools/terminal.md)
+* [Browsers](https://github.com/elewa-academy/General-Resources/blob/master/developer-tools/chrome.md)
+* [Building with Gulp & Babel](https://github.com/elewa-academy/General-Resources/blob/master/developer-tools/building-transpilers.md)
+* [Postman](https://github.com/elewa-academy/General-Resources/blob/master/developer-tools/postman.md)
+* [Sketchboard.io](https://github.com/elewa-academy/General-Resources/blob/master/developer-tools/sketchboard.md)
