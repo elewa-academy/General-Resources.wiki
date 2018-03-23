@@ -1,11 +1,14 @@
-<a href="http://elewa.education/blog" target="_blank"><img src="https://user-images.githubusercontent.com/18554853/34921062-506450ae-f97d-11e7-875f-6feeb26ad72d.png" width="100" height="40"/></a>
+* [Home](./Home.md)
+* [Key Resources](./key-resources.md)
+* [Soft Skills](./soft-skills.md)
+* [Programming Resources](./programming-resources.md)
+* [JavaScript](./javascript.md)
+* [HTML & CSS](./html-css.md)
+* [Developer Tools](./developer-tools.md)
+* [Application Design](./application-design.md)
+* [JS Libraries](./js-libraries.md)
+* [Frontend Libraries](./frontend-libraries.md)
+* [Backend Libraries](./backend-libraries.md)
+* [Job Search](./job-search.md)
 
-* ee
-* ddd
-  * [teste local](./teste.md)
-  * [teste absolute](https://github.com/elewa-academy/General-Resources/wiki/teste)
-<details>
-  <summary>Click to expand</summary>
-  <a href="https://github.com/elewa-academy/General-Resources/wiki/teste">teste</a> <br>
-  <a href="./teste.md">dd</a>
-</details>
+![](https://user-images.githubusercontent.com/18554853/34921062-506450ae-f97d-11e7-875f-6feeb26ad72d.png)
