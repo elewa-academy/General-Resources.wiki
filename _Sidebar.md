@@ -7,6 +7,7 @@
 * [Developer Tools](Developer-Tools)
 * [Application Design](Application-Design)
 * [JS Libraries](JS-Libraries)
+* [Testing Tools](Testing-Tools)
 * [Frontend Libraries](Frontend-Libraries)
 * [Backend Libraries](Backend-Libraries)
 * [Job Search](Job-Search)
