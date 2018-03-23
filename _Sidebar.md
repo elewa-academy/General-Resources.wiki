@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Key Resources](Key-Resources)
+* [Vocabulary](Vocabulary)
 * [Soft Skills](Soft-Skills)
 * [Programming Resources](Programming-Resources)
 * [JavaScript](JavaScript)
