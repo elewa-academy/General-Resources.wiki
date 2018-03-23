@@ -2,6 +2,7 @@ Anything to do with Vanilla JavaScript.
 
 * [JavaScript.info](http://javascript.info/)
 * [A Practical Introduction](https://shawnr.gitbooks.io/practical-introduction-to-javascript/content/)
+* [Well-Organized Examples](https://github.com/ClarkGH/OrganizedJS)
 * [Awesome JavaScript Learning](https://github.com/micromata/awesome-javascript-learning)
 * [Tricky Things](https://github.com/elewa-academy/General-Resources/blob/master/javascript/tricky-things.md)
 * [Objects](https://github.com/elewa-academy/General-Resources/blob/master/javascript/js/01-objects-1.md)
