@@ -6,4 +6,4 @@ Feel free to add your favorite resources, or comment on existing ones.
 
 ___
 
-Can anyone explain this: [JohnLenonMaghanoy](https://github.com/johnlenonmaghanoy?tab=repositories)
+Can anyone explain this: [johnlenonmaghanoy](https://github.com/johnlenonmaghanoy?tab=repositories)
