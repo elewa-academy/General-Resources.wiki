@@ -1,1 +1,1 @@
-new
+* [Lodash](https://github.com/elewa-academy/General-Resources/blob/master/js-libraries/lodash.md)
