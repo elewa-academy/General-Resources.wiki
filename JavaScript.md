@@ -13,3 +13,8 @@ Anything to do with Vanilla JavaScript.
 * [Scope & Context 2 - Closures](https://github.com/elewa-academy/General-Resources/blob/master/javascript/closures.md)
 * [Functions](https://github.com/elewa-academy/General-Resources/blob/master/javascript/js/01-functions.md)
 * [Primitives & Coersion](https://github.com/elewa-academy/General-Resources/blob/master/javascript/js/03-primitives.md)
+* [ES6](https://github.com/elewa-academy/General-Resources/blob/master/javascript/es-star.md)
+* [The DOM](https://github.com/elewa-academy/General-Resources/blob/master/javascript/dom.md)
+* [Async 1](https://github.com/elewa-academy/General-Resources/blob/master/javascript/async.md)
+* [Async 2](https://github.com/elewa-academy/General-Resources/blob/master/javascript/async-callbacks.md)
+* [Async 3](https://github.com/elewa-academy/General-Resources/blob/master/javascript/async-to-sort.md)
