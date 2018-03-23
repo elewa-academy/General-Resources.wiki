@@ -5,5 +5,5 @@
 <details>
   <summary>Click to expand</summary>
   <a href="https://github.com/elewa-academy/General-Resources/wiki/teste">teste</a> <br>
-  <a href="./d"></a>
+  <a href="./teste.html"></a>
 </details>
