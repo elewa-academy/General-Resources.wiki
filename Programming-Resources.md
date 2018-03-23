@@ -1,5 +1,6 @@
 The concepts and skills that will help you with any programming language.
 
+* [Pseudocode](http://dondi.lmu.build/share/intro/pseudocode2js-v02.pdf)
 * [Writing Clean Code](https://github.com/elewa-academy/General-Resources/blob/master/programming-resources/clean-code.md)
 * [Abstractions](https://github.com/elewa-academy/General-Resources/blob/master/programming-resources/abstractions.md)
 * [Solving Problems with Code](https://elewa-academy.github.io/Fundamentals/04-codewars-gallery/)
