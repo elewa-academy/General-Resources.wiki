@@ -1,5 +1,5 @@
 * [Home](./Home)
-* [Key Resources](Key Resources)
+* [Key Resources](Key-Resources)
 * [Soft Skills](./soft-skills.md)
 * [Programming Resources](./programming-resources.md)
 * [JavaScript](./javascript.md)
