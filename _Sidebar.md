@@ -1,4 +1,4 @@
-* [Main](Main)
+* [Home](Home)
 * [Key Resources](Key-Resources)
 * [Vocabulary](Vocabulary)
 * [Soft Skills](Soft-Skills)
