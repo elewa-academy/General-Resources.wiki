@@ -12,6 +12,7 @@
 * [Testing Tools](Testing-Tools)
 * [Frontend Libraries](Frontend-Libraries)
 * [Backend Libraries](Backend-Libraries)
+* [CS 101](CS-101)
 * [Job Search](Job-Search)
 
 
