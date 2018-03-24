@@ -12,7 +12,6 @@
 * [Frontend Libraries](Frontend-Libraries)
 * [Backend Libraries](Backend-Libraries)
 * [Job Search](Job-Search)
-* [Home](https://elewa-academy.github.io)
 
 
 ___
