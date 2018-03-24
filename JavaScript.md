@@ -16,6 +16,5 @@ Anything to do with Vanilla JavaScript.
 * [Primitives & Coersion](https://github.com/elewa-academy/General-Resources/blob/master/javascript/js/03-primitives.md)
 * [ES6](https://github.com/elewa-academy/General-Resources/blob/master/javascript/es-star.md)
 * [The DOM](https://github.com/elewa-academy/General-Resources/blob/master/javascript/dom.md)
-* [Async 1](https://github.com/elewa-academy/General-Resources/blob/master/javascript/async.md)
-* [Async 2](https://github.com/elewa-academy/General-Resources/blob/master/javascript/async-callbacks.md)
-* [Async 3](https://github.com/elewa-academy/General-Resources/blob/master/javascript/async-to-sort.md)
+  * [Video Series](https://www.youtube.com/playlist?list=PL4cUxeGkcC9jAhrjtZ9U93UMIhnCc44MH)
+  * Markdowns: [Async 1](https://github.com/elewa-academy/General-Resources/blob/master/javascript/async.md), [Async 2](https://github.com/elewa-academy/General-Resources/blob/master/javascript/async-callbacks.md), [Async 3](https://github.com/elewa-academy/General-Resources/blob/master/javascript/async-to-sort.md)
