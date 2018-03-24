@@ -1,1 +1,1 @@
-<a href="https://elewa-academy.github.io" target="_blank"><h2>Back to Curriculum Home</h2></a>
+<a href="https://elewa-academy.github.io" target="_blank">Back to Curriculum Home</a>
