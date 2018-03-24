@@ -3,6 +3,7 @@ The concepts and skills that will help you with any programming language.
 * [What is a Beginner?](https://zedshaw.com/2015/06/16/early-vs-beginning-coders/)
 * [Improve Your Typing](https://www.keybr.com/#!profile)
 * [Developer Road Map](https://github.com/kamranahmedse/developer-roadmap)
+* [the Web Development world](https://coggle.it/diagram/Vz9LvW8byvN0I38x)
 * [Pseudocode](http://dondi.lmu.build/share/intro/pseudocode2js-v02.pdf)
 * [Writing Clean Code](https://github.com/elewa-academy/General-Resources/blob/master/programming-resources/clean-code.md)
 * [Abstractions](https://github.com/elewa-academy/General-Resources/blob/master/programming-resources/abstractions.md)
