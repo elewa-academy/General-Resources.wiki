@@ -3,6 +3,7 @@
 * [Vocabulary](Vocabulary)
 * [Soft Skills](Soft-Skills)
 * [Programming Resources](Programming-Resources)
+* [Web Development](Web-Development)
 * [JavaScript](JavaScript)
 * [HTML & CSS](HTML-&-CSS)
 * [Application Design](Application-Design)
