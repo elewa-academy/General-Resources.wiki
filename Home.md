@@ -9,7 +9,7 @@ ___
 ### Elewa Portfolios
 
 * [Studentius Ficticius](https://elewa-student.github.io)
-
+* [Jake's portfolio](https://jakeduke.github.io)
 
 
 ___
