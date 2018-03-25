@@ -18,6 +18,7 @@ Anything to do with Vanilla JavaScript.
 * [Scope & Context 2 - Closures](https://github.com/elewa-academy/General-Resources/blob/master/javascript/closures.md)
 * [Functions](https://github.com/elewa-academy/General-Resources/blob/master/javascript/js/01-functions.md)
 * [Primitives & Coersion](https://github.com/elewa-academy/General-Resources/blob/master/javascript/js/03-primitives.md)
+* [Trove of Goodies](https://github.com/enkidevs/curriculum/tree/master/javascript/core)
 * [ES6](https://github.com/elewa-academy/General-Resources/blob/master/javascript/es-star.md)
 * [The DOM](https://github.com/elewa-academy/General-Resources/blob/master/javascript/dom.md)
 * Async:
