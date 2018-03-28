@@ -1,7 +1,11 @@
 Great code to study.  Some is from class examples, some is from Elewa projects, and some are open-source projects. 
 
+Tips for reading source code:
+* [Navigating Codebase](https://github.com/elewa-academy/General-Resources/blob/master/programming-resources/navigating-codebase.md)
+* Analyzing Architecture: [Template](https://github.com/elewa-academy/Analyzing-Repos-Template), [Demo](https://github.com/elewa-student/Analyzing-Architecture/tree/master)
 
-* [Self-Assessment](https://github.com/elewa-academy/General-Resources/tree/master/code-to-study/self-assessments/just-the-basics) - See what you're made of
+
+[Self-Assessment](https://github.com/elewa-academy/General-Resources/tree/master/code-to-study/self-assessments/just-the-basics) - See what you're made of
 
 [Progressive Refactors](https://github.com/elewa-academy/General-Resources/tree/master/code-to-study/progressive-refactors):
 * Small projects that become big projects in little steps. You will learn a lot about planning and growing applications from studying this code.  These are best for extended individual study or group discussions.  
