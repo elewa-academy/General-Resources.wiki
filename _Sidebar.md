@@ -7,6 +7,7 @@
 * [JavaScript](JavaScript)
 * [HTML & CSS](HTML-&-CSS)
 * [Application Design](Application-Design)
+* [Code to Study](Code-to-Study)
 * [Developer Tools](Developer-Tools)
 * [JS Libraries](JS-Libraries)
 * [Testing Tools](Testing-Tools)
