@@ -1,4 +1,4 @@
-Words, lots of them.
+Words are power.  Learn the vocabulary and rest will come.
 
 Single Words:
 
