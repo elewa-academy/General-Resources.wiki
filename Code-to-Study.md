@@ -28,3 +28,7 @@ Tips for reading source code:
 * [Vanilla Fullstack](https://github.com/elewa-student/Vanilla-Fullstack)
 * [A Tale of Two Ports](https://github.com/elewa-academy/General-Resources/tree/master/code-to-study/vanilla-fullstack/tale-of-two-ports)
 * [Everything at Once](https://github.com/elewa-academy/General-Resources/tree/master/code-to-study/vanilla-fullstack/everything-at-once)
+
+Open-Source Projects:
+* [Choosing a good one - Quora](https://www.quora.com/Where-can-a-programming-beginner-go-to-read-good-code)
+* [Choosing a good one - yCombinator](https://news.ycombinator.com/item?id=7602237)
