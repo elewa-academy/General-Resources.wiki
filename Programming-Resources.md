@@ -20,3 +20,4 @@ The concepts and skills that will help you with any programming language.
 * [Programming Paradigms](https://github.com/elewa-academy/General-Resources/tree/master/programming-resources/programming-and-paradigms)
 * [Security](https://github.com/elewa-academy/General-Resources/blob/master/programming-resources/security.md)
 * [Event Driven Programming](https://github.com/elewa-academy/General-Resources/blob/master/programming-resources/programming-and-paradigms/04-event-driven-programming.md)
+* [Every Programmer Should Know](https://github.com/colevandersWands/every-programmer-should-know)
