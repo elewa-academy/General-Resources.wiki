@@ -6,7 +6,7 @@ Feel free to add your favorite resources, or comment on existing ones.
 
 ___
 
-### Elewa Portfolios
+### Your Portfolios
 
 * [Studentius Ficticius](https://elewa-student.github.io)
 * [Jake's portfolio](https://jakeduke.github.io)
