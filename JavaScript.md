@@ -10,6 +10,7 @@ Anything to do with Vanilla JavaScript.
   * [The Web Guys](https://www.youtube.com/user/TechGuyWeb/videos)
 * [Tricky Things](https://github.com/elewa-academy/General-Resources/blob/master/javascript/tricky-things.md)
 * [Objects](https://github.com/elewa-academy/General-Resources/blob/master/javascript/js/01-objects-1.md):
+  * [Video Walk-Through](https://github.com/elewa-academy/General-Resources/tree/master/javascript/object-video-code)
   * [Progressive Examples](https://github.com/elewa-academy/General-Resources/tree/master/javascript/using-js/objects)
   * [Prototypes](https://github.com/elewa-academy/General-Resources/blob/master/javascript/using-js/prototypes.md)
   * [Factories](https://github.com/elewa-academy/General-Resources/blob/master/javascript/using-js/factories.md)
