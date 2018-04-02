@@ -3,7 +3,7 @@ Things that make our lives easier.
 * [Node's 3 Superpowers](https://github.com/elewa-academy/General-Resources/blob/master/developer-tools/node-js.md)
 * [NPM](https://github.com/elewa-academy/General-Resources/blob/master/developer-tools/node-npm-yarn.md)
 * [Git & GitHub](https://github.com/elewa-academy/General-Resources/blob/master/developer-tools/git-github/README.md)
-  * [great ssh setup guide]()
+  * [great ssh setup guide](https://stackoverflow.com/questions/11200237/how-do-i-get-git-to-default-to-ssh-and-not-https-for-new-repositories?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa)
 * [Shell Scripts](https://github.com/elewa-academy/General-Resources/blob/master/developer-tools/terminal.md)
 * [Browsers](https://github.com/elewa-academy/General-Resources/blob/master/developer-tools/chrome.md)
 * [Building with Gulp & Babel](https://github.com/elewa-academy/General-Resources/blob/master/developer-tools/building-transpilers.md)
