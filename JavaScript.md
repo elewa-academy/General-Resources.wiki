@@ -11,6 +11,7 @@ Anything to do with Vanilla JavaScript.
 * [Tricky Things](https://github.com/elewa-academy/General-Resources/blob/master/javascript/tricky-things.md)
 * [Objects](https://github.com/elewa-academy/General-Resources/blob/master/javascript/js/01-objects-1.md):
   * [Video Walk-Through](https://github.com/elewa-academy/General-Resources/tree/master/javascript/object-video-code)
+  * [Using Single Objects](https://github.com/elewa-academy/General-Resources/blob/85125b999b74f6e757b8357758bc1ccbff0b2824/programming-resources/programming-and-paradigms/02-oop-single-objects.md)
   * [Progressive Examples](https://github.com/elewa-academy/General-Resources/tree/master/javascript/using-js/objects)
   * [Prototypes](https://github.com/elewa-academy/General-Resources/blob/master/javascript/using-js/prototypes.md)
   * [Factories](https://github.com/elewa-academy/General-Resources/blob/master/javascript/using-js/factories.md)
