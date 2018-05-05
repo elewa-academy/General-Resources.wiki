@@ -1,5 +1,6 @@
 1. [Home](Home)
 2. [Key Resources](Key-Resources)
+3. [Templates](Templates)
 3. [Vocabulary](Vocabulary)
 4. [Soft Skills](Soft-Skills)
 5. [Programming Resources](Programming-Resources)
