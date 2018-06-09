@@ -2,21 +2,21 @@ questions:
 
 
 HTML
-- What is HTML?
-- If I do not put <!DOCTYPE html> will html 5 work correctly?
+- What is HTML? hyper text markup language. 
+- If I do not put <!DOCTYPE html> will html 5 work correctly? no.
 - What are html tags? What is the difference between HTML tag and HTML element?
-- Do all elements have an end tag?
+- Do all elements have an end tag? no. 
 - Does hyperlink only apply to text?
 - What are the tags to separate text in one element i.e. <div>
-- What are canvas?
-- What is SVG?
-- What is the purpose of <figure> element
+- What are canvas? its used to draw graphics on the fly via JS. 
+- What is SVG? scalable vector graphics. Used to define graphics for the web. 
+- What is the purpose of <figure> element: used to markup a photo in a doc.
 - What is cookie and how it differs from localStorage
 *- How to add copyright symbol to a page?
 *- What are the new form element types in HTML5?
-*- Required word, where do we use it and why?
-*- Discuss browser compatibility vs HTML standards
-*- How to define data attributes for elements?
+*- Required word, where do we use it and why? its a boolean attribute. it specifies that the element must be specified before submitting the form. input, select, text area. 
+*- Discuss browser compatibility vs HTML standards.
+*- How to define data attributes for elements? <div id = "" div>
 
 CSS
 - Explain different ways of adding CSS to HTML (there are 3)
