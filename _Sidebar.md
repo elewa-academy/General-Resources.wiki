@@ -1,5 +1,5 @@
 1. [Home](Home)
-3. [Templates](Templates)
+3. [Using this Curriculum](Using-This-Course)
 2. [Key Resources](Key-Resources)
 3. [Vocabulary](Vocabulary)
 4. [Soft Skills](Soft-Skills)
