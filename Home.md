@@ -14,4 +14,4 @@ ___
 
 ___
 
-Can anyone explain this: [johnlenonmaghanoy](https://github.com/johnlenonmaghanoy?tab=repositories)
+Can anyone explain this: [johnlenonmaghanoy](https://github.com/johnlenonmaghanoy)
